@@ -1,0 +1,29 @@
+{
+  "actions": [],
+  "autoname": "format:BRD-{YYYY}-{#####}",
+  "creation": "2026-05-17 00:00:00.000000",
+  "doctype": "DocType",
+  "editable_grid": 1,
+  "engine": "InnoDB",
+  "field_order": ["sow", "boar", "service_date", "breeding_method", "expected_farrowing_date", "status", "notes"],
+  "fields": [
+    {"fieldname": "sow", "fieldtype": "Link", "in_list_view": 1, "label": "Sow", "options": "Pig", "reqd": 1},
+    {"fieldname": "boar", "fieldtype": "Link", "in_list_view": 1, "label": "Boar", "options": "Pig"},
+    {"default": "Today", "fieldname": "service_date", "fieldtype": "Date", "in_list_view": 1, "label": "Service Date", "reqd": 1},
+    {"fieldname": "breeding_method", "fieldtype": "Select", "label": "Breeding Method", "options": "Natural\nArtificial Insemination"},
+    {"fieldname": "expected_farrowing_date", "fieldtype": "Date", "in_list_view": 1, "label": "Expected Farrowing Date"},
+    {"default": "Served", "fieldname": "status", "fieldtype": "Select", "in_list_view": 1, "label": "Status", "options": "Served\nConfirmed Pregnant\nNot Pregnant\nFarrowed\nCancelled"},
+    {"fieldname": "notes", "fieldtype": "Small Text", "label": "Notes"}
+  ],
+  "links": [],
+  "modified": "2026-05-17 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Piggery Farming",
+  "name": "Breeding Event",
+  "owner": "Administrator",
+  "permissions": [{"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1}],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": []
+}
+

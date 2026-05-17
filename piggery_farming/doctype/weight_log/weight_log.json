@@ -1,0 +1,28 @@
+{
+  "actions": [],
+  "autoname": "format:WGT-{YYYY}-{#####}",
+  "creation": "2026-05-17 00:00:00.000000",
+  "doctype": "DocType",
+  "editable_grid": 1,
+  "engine": "InnoDB",
+  "field_order": ["pig", "batch", "weighing_date", "weight", "body_condition_score", "notes"],
+  "fields": [
+    {"fieldname": "pig", "fieldtype": "Link", "in_list_view": 1, "label": "Pig", "options": "Pig"},
+    {"fieldname": "batch", "fieldtype": "Link", "label": "Batch", "options": "Pig Batch"},
+    {"default": "Today", "fieldname": "weighing_date", "fieldtype": "Date", "in_list_view": 1, "label": "Weighing Date", "reqd": 1},
+    {"fieldname": "weight", "fieldtype": "Float", "in_list_view": 1, "label": "Weight (Kg)", "reqd": 1},
+    {"fieldname": "body_condition_score", "fieldtype": "Select", "label": "Body Condition Score", "options": "\n1\n2\n3\n4\n5"},
+    {"fieldname": "notes", "fieldtype": "Small Text", "label": "Notes"}
+  ],
+  "links": [],
+  "modified": "2026-05-17 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Piggery Farming",
+  "name": "Weight Log",
+  "owner": "Administrator",
+  "permissions": [{"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1}],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": []
+}
+

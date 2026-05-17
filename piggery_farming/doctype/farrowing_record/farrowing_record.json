@@ -1,0 +1,31 @@
+{
+  "actions": [],
+  "autoname": "format:FAR-{YYYY}-{#####}",
+  "creation": "2026-05-17 00:00:00.000000",
+  "doctype": "DocType",
+  "editable_grid": 1,
+  "engine": "InnoDB",
+  "field_order": ["breeding_event", "sow", "farrowing_date", "born_alive", "stillborn", "mummified", "total_born", "average_birth_weight", "notes"],
+  "fields": [
+    {"fieldname": "breeding_event", "fieldtype": "Link", "label": "Breeding Event", "options": "Breeding Event"},
+    {"fieldname": "sow", "fieldtype": "Link", "in_list_view": 1, "label": "Sow", "options": "Pig", "reqd": 1},
+    {"default": "Today", "fieldname": "farrowing_date", "fieldtype": "Date", "in_list_view": 1, "label": "Farrowing Date", "reqd": 1},
+    {"fieldname": "born_alive", "fieldtype": "Int", "label": "Born Alive"},
+    {"fieldname": "stillborn", "fieldtype": "Int", "label": "Stillborn"},
+    {"fieldname": "mummified", "fieldtype": "Int", "label": "Mummified"},
+    {"fieldname": "total_born", "fieldtype": "Int", "in_list_view": 1, "label": "Total Born", "read_only": 1},
+    {"fieldname": "average_birth_weight", "fieldtype": "Float", "label": "Average Birth Weight (Kg)"},
+    {"fieldname": "notes", "fieldtype": "Small Text", "label": "Notes"}
+  ],
+  "links": [],
+  "modified": "2026-05-17 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Piggery Farming",
+  "name": "Farrowing Record",
+  "owner": "Administrator",
+  "permissions": [{"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1}],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": []
+}
+

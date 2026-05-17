@@ -1,0 +1,29 @@
+{
+  "actions": [],
+  "autoname": "format:WEA-{YYYY}-{#####}",
+  "creation": "2026-05-17 00:00:00.000000",
+  "doctype": "DocType",
+  "editable_grid": 1,
+  "engine": "InnoDB",
+  "field_order": ["farrowing_record", "sow", "weaning_date", "piglets_weaned", "average_weaning_weight", "destination_batch", "notes"],
+  "fields": [
+    {"fieldname": "farrowing_record", "fieldtype": "Link", "label": "Farrowing Record", "options": "Farrowing Record"},
+    {"fieldname": "sow", "fieldtype": "Link", "in_list_view": 1, "label": "Sow", "options": "Pig", "reqd": 1},
+    {"default": "Today", "fieldname": "weaning_date", "fieldtype": "Date", "in_list_view": 1, "label": "Weaning Date", "reqd": 1},
+    {"fieldname": "piglets_weaned", "fieldtype": "Int", "in_list_view": 1, "label": "Piglets Weaned"},
+    {"fieldname": "average_weaning_weight", "fieldtype": "Float", "label": "Average Weaning Weight (Kg)"},
+    {"fieldname": "destination_batch", "fieldtype": "Link", "label": "Destination Batch", "options": "Pig Batch"},
+    {"fieldname": "notes", "fieldtype": "Small Text", "label": "Notes"}
+  ],
+  "links": [],
+  "modified": "2026-05-17 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Piggery Farming",
+  "name": "Weaning Record",
+  "owner": "Administrator",
+  "permissions": [{"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1}],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": []
+}
+
